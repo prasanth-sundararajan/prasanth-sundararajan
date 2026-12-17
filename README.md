@@ -2,7 +2,7 @@
 
 **Generative AI · Agentic AI · AI Agents · AI Automation · Senior SRE** · 10+ years · Chennai, India
 
-I spent a decade keeping production systems reliable, secure and cost-efficient at Optum, DTCC, Innova and EIT Services (DXC Technology). Now I build **Generative AI apps, AI agents and AI automations** that are ready for production, not just a notebook. Four of them are live.
+I spent a decade keeping production systems reliable, secure and cost-efficient at Optum, DTCC, Innova and EIT Services (DXC Technology). Now I build **Generative AI apps, AI agents and AI automations** that are ready for production, not Five of them are live.. Four of them are live.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live%20projects-6D28D9?logo=googlechrome&logoColor=white)](https://www.kowsalyagroups.com/prasanth/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Prasanth%20S-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prasanth-s-a093a7109/)
@@ -11,12 +11,12 @@ I spent a decade keeping production systems reliable, secure and cost-efficient 
 
 ## 🚀 Featured projects
 
-Four of these are live, each with a case study on my **[portfolio](https://www.kowsalyagroups.com/prasanth/portfolio/)**.
+Five of these are live. Four have a case study on my **[portfolio](https://www.kowsalyagroups.com/prasanth/portfolio/)**.
 
 <table>
 <tr><td width="50%" valign="top"><a href="https://www.kowsalyagroups.com/techstack/datapilot/"><img src="assets/datapilot-card.png" alt="DataPilot"></a><br><b>DataPilot</b>: AutoGen agents plan, code, run and fix their own data analysis.<br>[🌐 Live demo](https://www.kowsalyagroups.com/techstack/datapilot/) · [💻 Code](https://github.com/prasanth-sundararajan/datapilot)</td><td width="50%" valign="top"><a href="https://www.kowsalyagroups.com/techstack/launchscout/"><img src="assets/launchscout-card.png" alt="LaunchScout"></a><br><b>LaunchScout</b>: A CrewAI crew of four agents writes a sourced competitor report.<br>[🌐 Live demo](https://www.kowsalyagroups.com/techstack/launchscout/) · [💻 Code](https://github.com/prasanth-sundararajan/launchscout)</td></tr>
 <tr><td width="50%" valign="top"><a href="https://www.kowsalyagroups.com/techstack/ReviewLens/"><img src="assets/reviewlens-card.png" alt="ReviewLens"></a><br><b>ReviewLens</b>: LangChain turns a week of customer reviews into tagged insights.<br>[🌐 Live demo](https://www.kowsalyagroups.com/techstack/ReviewLens/) · [💻 Code](https://github.com/prasanth-sundararajan/reviewlens)</td><td width="50%" valign="top"><a href="https://www.kowsalyagroups.com/techstack/appointment-booking/"><img src="assets/slotease-card.png" alt="SlotEase"></a><br><b>SlotEase</b>: Booking SaaS with live slots, deposits and Google Calendar sync.<br>[🌐 Live demo](https://www.kowsalyagroups.com/techstack/appointment-booking/) · [💻 Code](https://github.com/prasanth-sundararajan/appointment-booking)</td></tr>
-<tr><td width="50%" valign="top"><a href="https://github.com/prasanth-sundararajan/hybrid-rag-assistant"><img src="assets/hybrid-rag-card.png" alt="Hybrid RAG Assistant"></a><br><b>Hybrid RAG Assistant</b>: FAISS + BM25 retrieval, reranking and a Neo4j knowledge graph.<br>[💻 Code](https://github.com/prasanth-sundararajan/hybrid-rag-assistant)</td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/prasanth-sundararajan/hybrid-rag-assistant"><img src="assets/hybrid-rag-card.png" alt="Hybrid RAG Assistant"></a><br><b>Hybrid RAG Assistant</b>: FAISS + BM25 retrieval, reranking and a Neo4j knowledge graph.<br>[💻 Code](https://github.com/prasanth-sundararajan/hybrid-rag-assistant)</td><td width="50%" valign="top"><a href="https://sri.kowsalyagroups.com"><img src="assets/sri-kowsalya-card.png" alt="Sri Kowsalya Readymades"></a><br><b>Sri Kowsalya Readymades</b>: Online clothing shop with Razorpay payments, owner pages and AI chat.<br>[🌐 Live website](https://sri.kowsalyagroups.com) · 🔒 Private code</td></tr>
 </table>
 
 ## What I build
