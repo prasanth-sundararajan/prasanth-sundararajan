@@ -2,7 +2,7 @@
 
 **Generative AI · Agentic AI · AI Agents · AI Automation · Senior SRE** · 10+ years · Chennai, India
 
-I spent a decade keeping production systems reliable, secure and cost-efficient at Optum, DTCC, Innova and EIT Services (DXC Technology). Now I build **Generative AI apps, AI agents and AI automations** that are ready for production, not Five of them are live.. Four of them are live.
+I spent a decade keeping production systems reliable, secure and cost-efficient at Optum, DTCC, Innova and EIT Services (DXC Technology). Now I build **Generative AI apps, AI agents and AI automations** that are ready for production, not just a notebook. Five of them are live.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live%20projects-6D28D9?logo=googlechrome&logoColor=white)](https://www.kowsalyagroups.com/prasanth/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Prasanth%20S-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prasanth-s-a093a7109/)
